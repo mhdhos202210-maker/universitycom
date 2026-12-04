@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إنشاء حساب | شكاوي الجامعة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <header class="topbar">
+    <a class="brand" href="index.html">🎓 نظام شكاوي الجامعة</a>
+    <div class="userbox" id="userbox"></div>
+  </header>
+  <main class="container">
+    <div id="flash"></div>
+    <section class="auth panel">
+      <h1>إنشاء حساب طالب</h1>
+      <form id="regForm">
+        <label>الاسم الكامل<input name="name" required maxlength="60"></label>
+        <label>الرقم الجامعي (أحرف إنجليزية/أرقام)<input name="username" required pattern="[A-Za-z0-9_.\-]{3,30}"></label>
+        <label>كلمة السر (6 أحرف على الأقل)<input type="password" name="password" required minlength="6"></label>
+        <label>تأكيد كلمة السر<input type="password" name="password2" required minlength="6"></label>
+        <button class="btn btn-block">إنشاء الحساب</button>
+      </form>
+      <p class="alt">لديك حساب؟ <a href="index.html">تسجيل الدخول</a></p>
+    </section>
+  </main>
+  <footer class="footer">نظام شكاوي الجامعة — مشروع تخرج</footer>
+  <script src="app.js"></script>
+</body>
+</html>
