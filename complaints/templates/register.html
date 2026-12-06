@@ -1,0 +1,19 @@
+<section class="auth panel">
+  <h1>إنشاء حساب طالب</h1>
+  <form method="post" action="/register">
+    <label>الاسم الكامل
+      <input name="name" value="{{NAME}}" required maxlength="60">
+    </label>
+    <label>الرقم الجامعي (أحرف إنجليزية/أرقام)
+      <input name="username" value="{{USERNAME}}" required pattern="[A-Za-z0-9_.\-]{3,30}" autocomplete="username">
+    </label>
+    <label>كلمة السر (6 أحرف على الأقل)
+      <input type="password" name="password" required minlength="6" autocomplete="new-password">
+    </label>
+    <label>تأكيد كلمة السر
+      <input type="password" name="password2" required minlength="6" autocomplete="new-password">
+    </label>
+    <button class="btn btn-block">إنشاء الحساب</button>
+  </form>
+  <p class="alt">لديك حساب؟ <a href="/login">تسجيل الدخول</a></p>
+</section>

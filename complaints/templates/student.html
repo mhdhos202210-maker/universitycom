@@ -1,0 +1,27 @@
+<section class="panel">
+  <h2>📝 تقديم شكوى جديدة</h2>
+  <form method="post" action="/student/submit" enctype="multipart/form-data" class="grid">
+    <label>نوع المشكلة
+      <select name="category" required>{{CATEGORIES}}</select>
+    </label>
+    <label>المكان (القاعة / المبنى)
+      <input name="location" value="{{LOCATION}}" required maxlength="80" placeholder="مثال: مبنى الهندسة - قاعة 12">
+    </label>
+    <label class="full">عنوان الشكوى
+      <input name="title" value="{{TITLE}}" required maxlength="100" placeholder="مثال: المكيف لا يعمل">
+    </label>
+    <label class="full">وصف المشكلة
+      <textarea name="description" required maxlength="1000" rows="4">{{DESCRIPTION}}</textarea>
+    </label>
+    <label class="full">إرفاق صورة (اختياري - حتى 5MB)
+      <input type="file" name="image" accept="image/png,image/jpeg,image/gif,image/webp">
+    </label>
+    <button class="btn full">إرسال الشكوى</button>
+  </form>
+</section>
+
+<section>
+  <h2>📋 شكاويّ</h2>
+  {{STATS}}
+  {{LIST}}
+</section>
