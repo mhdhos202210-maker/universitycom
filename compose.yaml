@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    image: university-complaints:1.0
+    ports:
+      - "8080:8080"
+    volumes:
+      - complaints-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  complaints-data:

@@ -1,0 +1,16 @@
+التشغيل (بعد تثبيت Docker Desktop وفتحه):
+  docker compose up --build -d
+ثم افتح http://localhost:8080   (المشرف: supervisor / admin123)
+
+أوامر للعرض:
+  docker images              عرض الـ Images
+  docker compose ps          عرض الـ Containers الشغالة
+  docker compose logs web    عرض السجل
+
+إثبات بقاء البيانات:
+  1) أنشئ حساب طالب وقدّم شكوى
+  2) docker compose down
+  3) docker compose up -d
+  4) سجّل الدخول من جديد: الشكوى ما زالت موجودة
+
+تحذير: الأمر docker compose down -v يحذف الـ volume مع البيانات.
