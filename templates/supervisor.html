@@ -1,0 +1,29 @@
+<section>
+  <h2>👁️ لوحة المشرف — كل الشكاوي</h2>
+  {{STATS}}
+  {{FILTERS}}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>الطالب</th><th>الشكوى</th><th>النوع / المكان</th><th>الحالة</th><th>الموظف</th><th>أُنشئت / عُدّلت</th></tr></thead>
+      <tbody>{{ROWS}}</tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>👥 حسابات قسم الصيانة</h2>
+  <p class="sub">أنشئ حساباً لموظف الصيانة ليدخل من نفس صفحة تسجيل الدخول.</p>
+  <form method="post" action="/supervisor/create-handler" class="grid">
+    <label>الاسم
+      <input name="name" required maxlength="60">
+    </label>
+    <label>اسم المستخدم
+      <input name="username" required pattern="[A-Za-z0-9_.\-]{3,30}">
+    </label>
+    <label class="full">كلمة السر (6 أحرف على الأقل)
+      <input type="password" name="password" required minlength="6" autocomplete="new-password">
+    </label>
+    <button class="btn full">إنشاء الحساب</button>
+  </form>
+  <ul class="staff">{{STAFF}}</ul>
+</section>

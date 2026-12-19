@@ -1,0 +1,14 @@
+<section class="auth panel">
+  <h1>تسجيل الدخول</h1>
+  <p class="sub">للطلاب وقسم الصيانة والمشرف — صفحة واحدة للجميع.</p>
+  <form method="post" action="/login">
+    <label>اسم المستخدم / الرقم الجامعي
+      <input name="username" value="{{USERNAME}}" required autofocus autocomplete="username">
+    </label>
+    <label>كلمة السر
+      <input type="password" name="password" required autocomplete="current-password">
+    </label>
+    <button class="btn btn-block">دخول</button>
+  </form>
+  <p class="alt">طالب جديد؟ <a href="/register">أنشئ حساباً</a></p>
+</section>
